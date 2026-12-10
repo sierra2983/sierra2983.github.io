@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>码产区二区一牛_码产区二区一牛品牌官网_数字资产与区块生态服务平台</title>
+<meta name="description" content="码产区二区一牛是专注于数字资产、区块生态与产业协同的品牌平台，提供码产区二区一牛资讯、生态服务、技术方案与社区共建，助力企业与个人稳健进入数字产业新阶段。">
+<meta name="keywords" content="码产区二区一牛,数字资产,区块生态,产业协同,码产区">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="码产区二区一牛_码产区二区一牛品牌官网">
+<meta property="og:description" content="码产区二区一牛专注数字资产与区块生态服务，提供资讯、技术方案、生态共建与社区支持。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0d3b8c;
+  --brand-light:#e8f1ff;
+  --accent:#12b886;
+  --accent-soft:#e6faf3;
+  --warn:#f08c00;
+  --ink:#1a2233;
+  --ink-2:#3d4a63;
+  --muted:#67748c;
+  --line:#dfe6f1;
+  --bg:#f6f9ff;
+  --bg-2:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,52,110,.10);
+  --shadow-sm:0 4px 14px rgba(24,52,110,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+:focus-visible{outline:3px solid rgba(31,111,235,.55);outline-offset:2px;border-radius:6px}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+/* 顶部信息条 */
+.topbar{background:linear-gradient(90deg,var(--brand-dark),var(--brand));color:#fff;font-size:.82rem}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:38px;flex-wrap:wrap}
+.topbar span{opacity:.92}
+.topbar .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#7ef2c8;margin-right:6px;vertical-align:middle}
+
+/* 导航 */
+header.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.16rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;box-shadow:var(--shadow-sm)}
+nav.mainnav ul{display:flex;list-style:none;gap:4px;flex-wrap:wrap}
+nav.mainnav a{display:block;padding:9px 13px;border-radius:9px;font-size:.94rem;color:var(--ink-2);font-weight:500;transition:.18s}
+nav.mainnav a:hover,nav.mainnav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:10px 18px;border-radius:10px;font-size:.92rem;font-weight:600;transition:.2s;white-space:nowrap}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{border:1px solid var(--line);background:#fff;color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none}
+.menu-toggle{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.22s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0c2e6e 0%,#14509f 45%,#1f6feb 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(18,184,134,.36),transparent 45%),radial-gradient(circle at 8% 88%,rgba(255,255,255,.16),transparent 42%);pointer-events:none}
+.hero .container{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:66px;padding-bottom:70px}
+.hero h1{font-size:2.35rem;line-height:1.3;letter-spacing:.5px;margin-bottom:16px;font-weight:800}
+.hero h1 em{font-style:normal;color:#8ff0d0}
+.hero p.lead{font-size:1.03rem;color:rgba(255,255,255,.9);max-width:34em;margin-bottom:24px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero-cta .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.42);color:#fff}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;border-color:#fff}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.42rem;color:#8ff0d0;font-weight:800}
+.hero-stats div span{font-size:.82rem;color:rgba(255,255,255,.82)}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.26);border-radius:20px;padding:22px;backdrop-filter:blur(8px)}
+.hero-card h2{font-size:1.02rem;margin-bottom:14px;color:#fff;font-weight:700}
+.hero-card ul{list-style:none;display:grid;gap:10px}
+.hero-card li{display:flex;gap:10px;font-size:.9rem;color:rgba(255,255,255,.9);line-height:1.6}
+.hero-card li::before{content:"◆";color:#8ff0d0;font-size:.7rem;margin-top:.42em}
+.hero-card .mini-note{margin-top:14px;padding-top:12px;border-top:1px dashed rgba(255,255,255,.3);font-size:.78rem;color:rgba(255,255,255,.7)}
+
+/* 通用 section */
+section{padding:64px 0}
+.section-head{max-width:760px;margin:0 auto 36px;text-align:center}
+.eyebrow{display:inline-block;font-size:.76rem;letter-spacing:2px;font-weight:700;color:var(--brand);background:var(--brand-light);padding:5px 13px;border-radius:999px;margin-bottom:12px}
+.section-head h2{font-size:1.7rem;color:var(--ink);line-height:1.4;margin-bottom:12px}
+.section-head p{color:var(--muted);font-size:.95rem}
+
+/* 关于 */
+.about{background:var(--bg-2)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
+.about-text p{color:var(--ink-2);margin-bottom:14px;font-size:.96rem}
+.about-points{list-style:none;display:grid;gap:12px;margin-top:18px}
+.about-points li{display:flex;gap:12px;align-items:flex-start;font-size:.92rem;color:var(--ink-2)}
+.about-points .tick{flex:0 0 24px;width:24px;height:24px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:.8rem;font-weight:800;margin-top:2px}
+.about-media{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.about-badge{position:absolute;left:16px;bottom:16px;background:rgba(12,46,110,.86);color:#fff;padding:10px 16px;border-radius:11px;font-size:.82rem;letter-spacing:.5px;backdrop-filter:blur(4px)}
+
+/* 服务卡片 */
+.services{background:linear-gradient(180deg,var(--bg) 0%,#eef4ff 100%)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;transition:.22s;display:flex;flex-direction:column;height:100%}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd4fb}
+.card-icon{width:48px;height:48px;border-radius:13px;background:var(--brand-light);color:var(--brand);display:grid;place-items:center;font-size:1.24rem;font-weight:800;margin-bottom:14px}
+.card h3{font-size:1.06rem;margin-bottom:9px;color:var(--ink)}
+.card p{font-size:.9rem;color:var(--muted);flex:1}
+.card .tag-row{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-size:.74rem;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:#0b7a5a;font-weight:600}
+
+/* 数据展示 */
+.figures{background:var(--brand-dark);color:#fff}
+.figures .section-head h2{color:#fff}
+.figures .section-head p{color:rgba(255,255,255,.76)}
+.figures .eyebrow{background:rgba(255,255,255,.14);color:#9ff3d8}
+.figure-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.figure-item{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:26px 14px;transition:.22s}
+.figure-item:hover{background:rgba(255,255,255,.13)}
+.figure-item strong{display:block;font-size:1.9rem;color:#8ff0d0;font-weight:800;line-height:1.2}
+.figure-item span{font-size:.86rem;color:rgba(255,255,255,.8)}
+
+/* 资讯 */
+.news{background:var(--bg-2)}
+.news-toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.filter-group{display:flex;gap:8px;flex-wrap:wrap}
+.filter-btn{padding:7px 15px;border-radius:999px;font-size:.85rem;background:#fff;border:1px solid var(--line);color:var(--ink-2);transition:.18s;font-weight:500}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.22s}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd4fb}
+.news-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:.3s}
+.news-card:hover img{transform:scale(1.035)}
+.news-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.news-meta{display:flex;gap:10px;align-items:center;font-size:.76rem;color:var(--muted);margin-bottom:9px;flex-wrap:wrap}
+.news-meta .cat{background:var(--accent-soft);color:#0b7a5a;padding:2px 9px;border-radius:999px;font-weight:600}
+.news-card h3{font-size:1rem;line-height:1.5;margin-bottom:9px;color:var(--ink)}
+.news-card p{font-size:.87rem;color:var(--muted);flex:1;margin-bottom:14px}
+.news-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px dashed var(--line);padding-top:12px;font-size:.82rem}
+.like-btn{display:inline-flex;align-items:center;gap:6px;color:var(--muted);padding:4px 8px;border-radius:8px;transition:.18s;font-size:.82rem}
+.like-btn:hover{background:var(--brand-light);color:var(--brand)}
+.like-btn.liked{color:#e8590c;font-weight:700}
+.read-more{color:var(--brand);font-weight:600;font-size:.84rem}
+.read-more:hover{text-decoration:underline}
+.news-empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0;font-size:.92rem}
+
+/* 生态/团队人物 */
+.people{background:linear-gradient(180deg,#eef4ff,var(--bg))}
+.people-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.person{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 18px;text-align:center;transition:.22s}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+.person img{width:82px;height:82px;border-radius:50%;object-fit:cover;margin:0 auto 14px;border:3px solid var(--brand-light)}
+.person h3{font-size:.98rem;margin-bottom:4px}
+.person .role{font-size:.8rem;color:var(--brand);font-weight:600;margin-bottom:10px}
+.person p{font-size:.84rem;color:var(--muted)}
+.info-btn{margin-top:14px;font-size:.82rem;color:var(--brand);font-weight:600;border:1px solid var(--brand-light);padding:6px 14px;border-radius:999px;transition:.18s;background:#fff}
+.info-btn:hover{background:var(--brand-light)}
+
+/* FAQ */
+.faq{background:var(--bg-2)}
+.faq-list{max-width:840px;margin:0 auto;display:grid;gap:12px}
+.faq-item{border:1px solid var(--line);border-radius:13px;background:#fff;overflow:hidden;transition:.2s}
+.faq-item.open{border-color:#bcd4fb;box-shadow:var(--shadow-sm)}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:17px 20px;text-align:left;font-size:.96rem;font-weight:600;color:var(--ink)}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .chev{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-light);color:var(--brand);display:grid;place-items:center;font-size:.74rem;transition:.24s}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-a p{padding-bottom:18px;font-size:.9rem;color:var(--muted)}
+
+/* CTA 表单 */
+.join{background:linear-gradient(135deg,#0c2e6e,#1f6feb);color:#fff}
+.join-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.join h2{font-size:1.65rem;margin-bottom:14px;line-height:1.4}
+.join p{color:rgba(255,255,255,.86);font-size:.94rem;margin-bottom:18px}
+.join ul{list-style:none;display:grid;gap:10px}
+.join li{font-size:.9rem;display:flex;gap:10px;color:rgba(255,255,255,.9)}
+.join li::before{content:"✔";color:#8ff0d0;font-weight:800}
+.join-form{background:#fff;border-radius:18px;padding:26px;color:var(--ink);box-shadow:var(--shadow)}
+.join-form h3{font-size:1.04rem;margin-bottom:16px}
+.form-row{margin-bottom:14px}
+.form-row label{display:block;font-size:.84rem;font-weight:600;color:var(--ink-2);margin-bottom:6px}
+.form-row input,.form-row select{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:9px;font-size:.9rem;font-family:inherit;color:var(--ink);background:#fff;transition:.18s}
+.form-row input:focus,.form-row select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.16)}
+.form-msg{font-size:.84rem;margin-top:10px;padding:9px 12px;border-radius:8px;display:none}
+.form-msg.ok{display:block;background:var(--accent-soft);color:#0b7a5a}
+.form-msg.err{display:block;background:#fdecec;color:#c92a2a}
+
+/* 页脚 */
+footer{background:#0a1f47;color:rgba(255,255,255,.78);padding:52px 0 26px;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:32px;margin-bottom:34px}
+footer h3{font-size:.96rem;color:#fff;margin-bottom:14px;font-weight:700}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a{color:rgba(255,255,255,.72);font-size:.86rem}
+footer a:hover{color:#8ff0d0;text-decoration:none}
+.foot-brand .logo{color:#fff;margin-bottom:12px}
+.foot-brand p{font-size:.85rem;line-height:1.8;color:rgba(255,255,255,.66);max-width:30em}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.8rem;color:rgba(255,255,255,.55)}
+.share-row{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.share-row button{font-size:.78rem;padding:6px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.24);color:rgba(255,255,255,.86);transition:.18s}
+.share-row button:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5)}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1rem;box-shadow:0 8px 22px rgba(31,111,235,.4);opacity:0;visibility:hidden;transform:translateY(12px);transition:.25s;z-index:70}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:hover{background:var(--brand-dark)}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(18px);background:#0a1f47;color:#fff;padding:11px 22px;border-radius:999px;font-size:.86rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.28s;z-index:90;max-width:88vw;text-align:center}
+#toast.show{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+
+/* 弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(10,31,71,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:100}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:16px;max-width:440px;width:100%;padding:26px;box-shadow:0 24px 60px rgba(10,31,71,.35);animation:pop .24s ease}
+@keyframes pop{from{opacity:0;transform:scale(.95) translateY(10px)}to{opacity:1;transform:none}}
+.modal h3{font-size:1.1rem;margin-bottom:10px}
+.modal p{font-size:.9rem;color:var(--muted);margin-bottom:18px}
+.modal-close{width:100%;margin-top:6px}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr;gap:30px;padding-top:50px;padding-bottom:54px}
+  .hero h1{font-size:2rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .people-grid{grid-template-columns:repeat(2,1fr)}
+  .figure-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid,.join-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:46px 0}
+  .menu-toggle{display:flex}
+  nav.mainnav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow-sm);display:none}
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;padding:10px 14px;gap:2px}
+  nav.mainnav a{padding:11px 12px}
+  .nav-actions .btn-ghost{display:none}
+  .hero h1{font-size:1.62rem}
+  .section-head h2{font-size:1.38rem}
+  .cards,.news-grid,.people-grid{grid-template-columns:1fr}
+  .figure-grid{grid-template-columns:repeat(2,1fr)}
+  .figure-item strong{font-size:1.5rem}
+  .hero-stats{gap:18px}
+  .foot-grid{grid-template-columns:1fr}
+  .join-form{padding:20px}
+  .modal{padding:20px}
+}
+@media (max-width:420px){
+  .hero h1{font-size:1.42rem}
+  .figure-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"码产区二区一牛",
+  "url":"https://www.example-machanqu.com/",
+  "description":"码产区二区一牛是专注数字资产、区块生态与产业协同的品牌平台，提供资讯、技术方案、生态共建与社区支持。",
+  "foundingDate":"2021-06-18",
+  "areaServed":"CN",
+  "sameAs":[],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "email":"hello@example-machanqu.com",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="topbar">
+  <div class="container">
+    <span><span class="dot"></span>码产区二区一牛 · 数字产业生态服务平台</span>
+    <span>生态资讯更新至 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="码产区二区一牛首页">
+      <span class="logo-mark" aria-hidden="true">码</span>
+      码产区二区一牛
+    </a>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#services">生态服务</a></li>
+        <li><a href="#figures">数据实力</a></li>
+        <li><a href="#news">产业资讯</a></li>
+        <li><a href="#people">生态伙伴</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入共建</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a href="#join" class="btn btn-primary">立即共建</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainnav" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div>
+        <h1 id="hero-title">码产区二区一牛，让数字资产与<em>产业生态</em>真正协同起来</h1>
+        <p class="lead">码产区二区一牛以数字资产管理与区块生态建设为核心，面向企业与个人提供资讯解读、技术方案、生态共建与社区支持，帮助参与者在清晰的规则下稳步进入数字产业新阶段。</p>
+        <div class="hero-cta">
+          <a href="#join" class="btn btn-primary">加入生态共建</a>
+          <a href="#services" class="btn btn-ghost">查看服务方案</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6 年</strong><span>生态运营积累</span></div>
+          <div><strong>3,800+</strong><span>合作与共建伙伴</span></div>
+          <div><strong>42 项</strong><span>技术与服务方案</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="生态速览">
+        <h2>生态速览 · 本周要点</h2>
+        <ul>
+          <li>码产区二区一牛数字资产合规框架完成年度更新，覆盖 12 类典型场景。</li>
+          <li>区块生态协同计划新增 3 家区域服务节点，服务半径进一步扩大。</li>
+          <li>面向个人参与者的数字资产认知课程开放第 9 期报名。</li>
+          <li>码产区二区一牛生态观察报告发布，梳理全年产业变化脉络。</li>
+        </ul>
+        <p class="mini-note">以上内容基于公开信息整理，仅作生态交流参考。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 品牌介绍 -->
+  <section id="about" class="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌介绍</span>
+        <h2 id="about-title">码产区二区一牛是谁</h2>
+        <p>从数字资产认知到区块生态落地，码产区二区一牛坚持清晰、稳健、可验证的服务路径。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>码产区二区一牛成立于 2021 年，早期以数字资产资讯整理与行业研究为起点，逐步形成资讯服务、技术方案、生态协同与社区共建四条主线。我们相信，数字产业的价值不在于噱头，而在于能否被真实场景持续验证。</p>
+          <p>围绕码产区二区一牛这一平台，我们为不同阶段的参与者设计了分层服务：初入者可获得体系化的认知课程与风险提示，企业客户可对接区块生态部署方案与协同资源，生态伙伴则能通过共建计划获得联合展示与长期运营支持。</p>
+          <p>在内容上，码产区二区一牛坚持来源可追溯、观点可讨论、结论可复核；在服务上，我们强调过程透明与阶段反馈，让每一次协作都能留下清晰记录，也让数字资产与产业协同的价值被更多人看见。</p>
+          <ul class="about-points">
+            <li><span class="tick">✓</span><span>以研究驱动的生态中枢，持续输出码产区二区一牛生态观察与场景分析。</span></li>
+            <li><span class="tick">✓</span><span>覆盖企业、个人与生态伙伴三类主体，服务路径分层清晰。</span></li>
+            <li><span class="tick">✓</span><span>以真实场景为落点，强调可验证、可复盘、可长期运营。</span></li>
+          </ul>
+        </div>
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=70" alt="码产区二区一牛团队在协作空间讨论数字资产与区块生态方案" loading="lazy" width="1000" height="750">
+          <span class="about-badge">码产区二区一牛 · 生态协作现场</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 生态服务 -->
+  <section id="services" class="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">生态服务</span>
+        <h2 id="services-title">码产区二区一牛的四类核心服务</h2>
+        <p>围绕数字资产与区块生态的真实需求，构建从认知到落地的完整服务链。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">资</div>
+          <h3>数字资产认知与规划</h3>
+          <p>面向个人与企业提供数字资产基础认知课程、风险识别清单与配置思路梳理，帮助参与者在充分理解规则的前提下做出稳健判断。码产区二区一牛强调先认知、后行动。</p>
+          <div class="tag-row"><span class="tag">认知课程</span><span class="tag">风险提示</span><span class="tag">路径规划</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">链</div>
+          <h3>区块生态部署方案</h3>
+          <p>结合企业业务流程，提供区块生态场景选型、数据结构梳理与阶段性落地建议，覆盖存证、协同记录、权益管理等方向，让技术方案与业务目标保持同频。</p>
+          <div class="tag-row"><span class="tag">场景选型</span><span class="tag">方案设计</span><span class="tag">阶段落地</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">协</div>
+          <h3>产业协同与资源对接</h3>
+          <p>码产区二区一牛连接区域服务节点、技术团队与内容伙伴，围绕具体项目开展资源对接与协同推进，减少信息差，提升生态协作效率与可信度。</p>
+          <div class="tag-row"><span class="tag">资源对接</span><span class="tag">联合运营</span><span class="tag">项目协同</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">研</div>
+          <h3>生态观察与研究输出</h3>
+          <p>定期发布码产区二区一牛生态观察、场景案例与产业变化解读，形成可持续参考的内容资产，为参与者提供判断依据与讨论基础。</p>
+          <div class="tag-row"><span class="tag">生态观察</span><span class="tag">案例复盘</span><span class="tag">趋势解读</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">课</div>
+          <h3>社区学习与共创</h3>
+          <p>通过线上分享、主题共读与小型工作坊，让对数字资产与区块生态感兴趣的参与者建立稳定连接，在交流中形成更成熟的认知框架。</p>
+          <div class="tag-row"><span class="tag">线上分享</span><span class="tag">主题共读</span><span class="tag">工作坊</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">服</div>
+          <h3>长期运营支持</h3>
+          <p>面向已落地项目提供内容更新、节点维护建议与运营复盘支持，帮助项目在真实使用中持续迭代，避免一次性交付带来的后续断层。</p>
+          <div class="tag-row"><span class="tag">内容更新</span><span class="tag">运营复盘</span><span class="tag">持续迭代</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section id="figures" class="figures" aria-labelledby="figures-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">数据实力</span>
+        <h2 id="figures-title">用长期积累支撑可信服务</h2>
+        <p>码产区二区一牛以持续的研究投入与生态运营，形成可被检验的服务基础。</p>
+      </div>
+      <div class="figure-grid">
+        <div class="figure-item"><strong>6 年</strong><span>生态运营积累</span></div>
+        <div class="figure-item"><strong>3,800+</strong><span>合作与共建伙伴</span></div>
+        <div class="figure-item"><strong>42 项</strong><span>技术与服务方案</span></div>
+        <div class="figure-item"><strong>160+</strong><span>生态观察与研究报告</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">产业资讯</span>
+        <h2 id="news-title">码产区二区一牛生态资讯</h2>
+        <p>聚焦数字资产与区块生态的最新动态，用具体内容记录产业变化的每一步。</p>
+      </div>
+      <div class="news-toolbar">
+        <div class="filter-group" role="group" aria-label="资讯分类筛选">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="asset">数字资产</button>
+          <button class="filter-btn" data-filter="chain">区块生态</button>
+          <button class="filter-btn" data-filter="coop">产业协同</button>
+        </div>
+        <span style="font-size:.84rem;color:#67748c" id="newsCount">共 6 条资讯</span>
+      </div>
+      <div class="news-grid" id="newsGrid">
+
+        <article class="news-card" data-cat="asset">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=800&q=70" alt="码产区二区一牛数字资产研讨会上展示的数据趋势分析图表" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">数字资产</span><span>2026-11-28</span></div>
+            <h3>数字资产合规框架完成年度更新，覆盖 12 类典型场景</h3>
+            <p>码产区二区一牛研究组完成合规框架年度迭代，围绕参与主体、信息记录与风险提示三个维度补齐细节，为不同阶段的参与者提供更清晰的行为边界参考。</p>
+            <div class="news-foot">
+              <button class="like-btn" data-likes="36" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">36</span></button>
+              <a href="#join" class="read-more">参与共建 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="chain">
+          <img src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=800&q=70" alt="码产区二区一牛区块生态节点部署示意与网络结构可视化" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">区块生态</span><span>2026-11-21</span></div>
+            <h3>区块生态协同计划新增 3 家区域服务节点</h3>
+            <p>新增节点将承担本地化咨询、方案预研与生态联络职能，码产区二区一牛的区域服务半径进一步扩大，生态协作的响应速度也随之提升。</p>
+            <div class="news-foot">
+              <button class="like-btn" data-likes="28" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">28</span></button>
+              <a href="#services" class="read-more">了解服务 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="coop">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70" alt="码产区二区一牛生态伙伴围绕产业协同项目展开讨论" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">产业协同</span><span>2026-11-14</span></div>
+            <h3>生态伙伴开放日：产业协同如何落到具体项目</h3>
+            <p>本期开放日围绕三个实际项目展开复盘，讨论资源对接、阶段目标与协作节奏，码产区二区一牛强调协同不是资源叠加，而是过程可见、结果可查。</p>
+            <div class="news-foot">
+              <button class="like-btn" data-likes="41" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">41</span></button>
+              <a href="#people" class="read-more">认识伙伴 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="asset">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="码产区二区一牛数字资产认知课程中的案例讲解页面" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">数字资产</span><span>2026-11-06</span></div>
+            <h3>数字资产认知课程第 9 期开放报名</h3>
+            <p>课程从基础概念、风险识别到参与路径规划逐层展开，配套案例复盘与答疑环节，帮助参与者在信息充分的前提下形成自己的判断标准。</p>
+            <div class="news-foot">
+              <button class="like-btn" data-likes="52" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">52</span></button>
+              <a href="#join" class="read-more">报名入口 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="chain">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=70" alt="码产区二区一牛区块生态部署中的服务器与数据协同设备" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">区块生态</span><span>2026-10-29</span></div>
+            <h3>存证与协同记录成为企业区块生态部署首选场景</h3>
+            <p>从近期项目反馈看，存证与协同记录因目标明确、效果可验证而更受企业欢迎。码产区二区一牛建议从高频、低风险场景切入，逐步扩展。</p>
+            <div class="news-foot">
+              <button class="like-btn" data-likes="23" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">23</span></button>
+              <a href="#faq" class="read-more">查看问答 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="coop">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="码产区二区一牛社区共创活动现场的参与者交流场景" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="news-meta"><span class="cat">产业协同</span><span>2026-10-18</span></div>
+            <h3>社区共创计划启动：让生态参与者从旁观到共建</h3>
+            <p>共创计划设置内容、服务与场景三类参与方向，参与者可提交主题提案，经由码产区二区一牛生态组评估后推进落地，形成长期协作关系。</p>
+            <div class="news-foot">
+              <button class="like-btn" data-likes="33" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">33</span></button>
+              <a href="#join" class="read-more">提交提案 →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 生态伙伴 -->
+  <section id="people" class="people" aria-labelledby="people-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">生态伙伴</span>
+        <h2 id="people-title">与码产区二区一牛同行的伙伴</h2>
+        <p>来自研究、技术、运营与内容方向的伙伴，共同构成码产区二区一牛的生态基础。</p>
+      </div>
+      <div class="people-grid">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="码产区二区一牛研究顾问林知远的工作照" loading="lazy" width="200" height="200">
+          <h3>林知远</h3>
+          <div class="role">研究顾问</div>
+          <p>长期关注数字资产结构与产业变化，负责码产区二区一牛生态观察报告的方法设计。</p>
+          <button class="info-btn" data-name="林知远" data-info="码产区二区一牛研究顾问，主持生态观察报告方法设计，擅长将复杂概念拆解为可讨论的框架。">查看简介</button>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="码产区二区一牛技术伙伴周清和的个人肖像" loading="lazy" width="200" height="200">
+          <h3>周清和</h3>
+          <div class="role">技术伙伴</div>
+          <p>负责区块生态方案中的数据结构与部署建议，推动技术方案与业务目标保持一致。</p>
+          <button class="info-btn" data-name="周清和" data-info="码产区二区一牛技术伙伴，专注区块生态部署与数据协同，强调从高频低风险场景切入。">查看简介</button>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="码产区二区一牛运营伙伴陈立川参与社区活动的照片" loading="lazy" width="200" height="200">
+          <h3>陈立川</h3>
+          <div class="role">运营伙伴</div>
+          <p>负责区域服务节点联络与生态协同计划推进，关注协作过程的透明与可复盘。</p>
+          <button class="info-btn" data-name="陈立川" data-info="码产区二区一牛运营伙伴，负责区域节点联络与协同计划推进，重视过程记录与阶段反馈。">查看简介</button>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=70" alt="码产区二区一牛内容伙伴苏晚晴的肖像照片" loading="lazy" width="200" height="200">
+          <h3>苏晚晴</h3>
+          <div class="role">内容伙伴</div>
+          <p>负责生态课程与主题共读内容策划，让专业知识以更易理解的方式被传递。</p>
+          <button class="info-btn" data-name="苏晚晴" data-info="码产区二区一牛内容伙伴，策划认知课程与主题共读，擅长将专业知识转化为清晰表达。">查看简介</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于码产区二区一牛的常见问答</h2>
+        <p>整理自真实咨询与生态交流，帮助你在参与前建立清晰预期。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">码产区二区一牛主要提供哪些服务？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>码产区二区一牛围绕数字资产认知、区块生态部署、产业协同与生态研究四条主线提供服务，并根据参与者所处阶段给出分层建议，避免一步到位的冒进式方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">个人参与者如何加入码产区二区一牛社区？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可通过页面底部的共建入口提交基本信息，说明感兴趣的方向。生态组会在两个工作日内给出回复，并邀请你参与最近一期的主题共读或线上分享。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">企业如何对接区块生态部署方案？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>建议先梳理业务目标与现有数据流程，再与码产区二区一牛技术伙伴进行需求沟通。我们会给出场景选型建议与阶段目标，确认后再推进具体方案设计。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">生态观察报告的内容来源是什么？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>报告基于公开信息、项目阶段反馈与生态伙伴交流整理，强调来源可追溯与结论可复核。码产区二区一牛会在每份报告后附方法说明与讨论入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否提供长期运营支持？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>提供。码产区二区一牛认为一次性交付容易造成后续断层，因此为已落地项目提供内容更新、节点维护建议与运营复盘支持，帮助项目在使用中持续迭代。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join" class="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="join-grid">
+        <div>
+          <h2 id="join-title">加入码产区二区一牛生态共建</h2>
+          <p>无论你是希望了解数字资产的个人参与者，还是正在寻找区块生态落地路径的企业团队，都可以在这里找到合适的协作方式。</p>
+          <ul>
+            <li>获得码产区二区一牛最新生态观察与资讯推送</li>
+            <li>优先参与主题共读、线上分享与生态伙伴开放日</li>
+            <li>对接区域服务节点与技术伙伴，减少信息差</li>
+            <li>获得清晰的服务路径说明与阶段反馈机制</li>
+          </ul>
+        </div>
+        <form class="join-form" id="joinForm" novalidate>
+          <h3>填写共建意向</h3>
+          <div class="form-row">
+            <label for="fname">称呼</label>
+            <input id="fname" name="fname" type="text" placeholder="请输入你的称呼" autocomplete="name">
+          </div>
+          <div class="form-row">
+            <label for="frole">参与方向</label>
+            <select id="frole" name="frole">
+              <option value="">请选择</option>
+              <option>数字资产认知学习</option>
+              <option>区块生态技术方案</option>
+              <option>产业协同与资源对接</option>
+              <option>内容共创与社区活动</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="fcontact">联系方式</label>
+            <input id="fcontact" name="fcontact" type="text" placeholder="邮箱或常用联系方式" autocomplete="email">
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">提交共建意向</button>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="logo"><span class="logo-mark" aria-hidden="true">码</span>码产区二区一牛</a>
+        <p>码产区二区一牛是专注数字资产、区块生态与产业协同的品牌平台，以研究驱动服务，以协同推动落地，为参与者提供清晰、稳健、可验证的生态支持。</p>
+        <div class="share-row">
+          <button type="button" id="footShare">分享本页</button>
+          <button type="button" id="footCopy">复制链接</button>
+        </div>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#services">生态服务</a></li>
+          <li><a href="#figures">数据实力</a></li>
+          <li><a href="#news">产业资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>生态内容</h3>
+        <ul>
+          <li><a href="#people">生态伙伴</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入共建</a></li>
+          <li><a href="#news">资讯筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>合作邮箱：hello@example-machanqu.com</li>
+          <li>社区联络：周一至周五 10:00-18:00</li>
+          <li>服务区域：全国生态服务节点</li>
+          <li><a href="#join">提交需求与建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2021–2026 码产区二区一牛 · 保留所有权利</span>
+      <span>内容仅供生态交流参考，请结合自身情况理性判断</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle">
+  <div class="modal">
+    <h3 id="infoModalTitle">伙伴简介</h3>
+    <p id="infoModalText"></p>
+    <button class="btn btn-ghost modal-close" id="infoModalClose">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ========== 移动端导航折叠 ========== */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainnav = document.getElementById('mainnav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainnav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ========== Toast ========== */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* ========== 资讯分类筛选 ========== */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var newsCards = document.querySelectorAll('#newsGrid .news-card');
+  var newsCount = document.getElementById('newsCount');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var visible = 0;
+      newsCards.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      newsCount.textContent = '共 ' + visible + ' 条资讯';
+    });
+  });
+
+  /* ========== 点赞 ========== */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var numEl = btn.querySelector('.like-num');
+      var cur = parseInt(numEl.textContent, 10) || 0;
+      var next = liked ? base + 1 : base;
+      numEl.textContent = next;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* ========== FAQ 展开折叠 ========== */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      // 手风琴：关闭其他
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ========== 伙伴信息弹窗 ========== */
+  var infoModal = document.getElementById('infoModal');
+  var infoModalText = document.getElementById('infoModalText');
+  var infoModalTitle = document.getElementById('infoModalTitle');
+  var infoModalClose = document.getElementById('infoModalClose');
+  document.querySelectorAll('.info-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      infoModalTitle.textContent = btn.getAttribute('data-name') + ' · 伙伴简介';
+      infoModalText.textContent = btn.getAttribute('data-info');
+      infoModal.classList.add('show');
+      infoModalClose.focus();
+    });
+  });
+  function closeInfoModal(){
+    infoModal.classList.remove('show');
+  }
+  infoModalClose.addEventListener('click', closeInfoModal);
+  infoModal.addEventListener('click', function(e){
+    if(e.target === infoModal) closeInfoModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && infoModal.classList.contains('show')) closeInfoModal();
+  });
+
+  /* ========== 复制链接 / 分享 ========== */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享码产区二区一牛');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast('链接已复制，欢迎分享码产区二区一牛');
+    }catch(err){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('footCopy').addEventListener('click', copyLink);
+  document.getElementById('footShare').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title:'码产区二区一牛 · 数字资产与区块生态服务平台',
+        text:'码产区二区一牛专注数字资产与区块生态服务，欢迎了解。',
+        url:window.location.href
+      }).catch(function(){});
+    }else{
+      showToast('可复制页面链接分享给好友');
+      copyLink();
+    }
+  });
+
+  /* ========== 共建表单 ========== */
+  var joinForm = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fname').value.trim();
+    var role = document.getElementById('frole').value;
+    var contact = document.getElementById('fcontact').value.trim();
+    formMsg.className = 'form-msg';
+    if(!name || !role || !contact){
+      formMsg.classList.add('err');
+      formMsg.textContent = '请完整填写称呼、参与方向与联系方式。';
+      return;
+    }
+    if(contact.length < 4){
+      formMsg.classList.add('err');
+      formMsg.textContent = '联系方式过短，请填写有效的邮箱或常用联系方式。';
+      return;
+    }
+    formMsg.classList.add('ok');
+    formMsg.textContent = '提交成功，' + name + '，码产区二区一牛生态组将在两个工作日内与你联系。';
+    joinForm.reset();
+    showToast('共建意向已提交');
+  });
+
+  /* ========== 回到顶部 ========== */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+            </html>
