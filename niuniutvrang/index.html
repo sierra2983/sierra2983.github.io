@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>牛牛TV_牛牛TV智能电视应用_牛牛TV影视娱乐平台</title>
+<meta name="description" content="牛牛TV是面向家庭的智能电视影音娱乐平台，聚合电影、剧集、综艺、少儿与体育内容，支持多端同步、高清播放与个性化推荐，为客厅带来轻松畅快的观影体验。">
+<meta name="keywords" content="牛牛TV,智能电视应用,影视娱乐,家庭观影,高清播放">
+<meta name="theme-color" content="#1c3f6e">
+<link rel="canonical" href="https://www.niuniutv.example.com/">
+<meta property="og:title" content="牛牛TV_智能电视影音娱乐平台">
+<meta property="og:description" content="牛牛TV聚合电影、剧集、综艺、少儿与体育内容，支持多端同步与高清播放，为家庭客厅带来轻松畅快的观影体验。">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --main:#1c3f6e;
+  --main-deep:#12294a;
+  --accent:#f2a33c;
+  --accent-deep:#d9862a;
+  --mint:#3fb59a;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --ink:#1d2733;
+  --ink-soft:#516074;
+  --line:#dde4ef;
+  --shadow:0 10px 28px rgba(20,42,74,.09);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  font-size:16px;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0;background:var(--main);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px;border-radius:8px}
+
+/* 顶部导航 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(28,63,110,.96);backdrop-filter:blur(8px);
+  color:#fff;box-shadow:0 2px 16px rgba(18,41,74,.18);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.32rem;font-weight:800;letter-spacing:.5px}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--accent),#ffd27a);
+  color:var(--main-deep);display:grid;place-items:center;font-size:1.05rem;font-weight:900;
+}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{
+  padding:8px 14px;border-radius:999px;font-size:.94rem;color:#dbe6f5;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(255,255,255,.14);color:#fff;outline:none}
+.nav-links a.active{background:var(--accent);color:var(--main-deep);font-weight:700}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.btn{
+  border:none;border-radius:999px;padding:9px 18px;font-size:.92rem;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}
+.btn-accent{background:var(--accent);color:var(--main-deep);box-shadow:0 6px 16px rgba(242,163,60,.32)}
+.btn-accent:hover{background:#ffb85c}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.menu-toggle{display:none;background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:10px;padding:8px 12px;font-size:1rem}
+
+/* 英雄区 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12294a 0%,#1c3f6e 48%,#27588f 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-140px;top:-110px;width:460px;height:460px;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,163,60,.34),transparent 68%);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:66px 0 72px;position:relative;z-index:1}
+.hero h1{font-size:2.5rem;line-height:1.28;letter-spacing:.5px;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.06rem;color:#d5e2f3;max-width:36em;margin-bottom:24px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.hero-tags span{
+  font-size:.84rem;padding:6px 14px;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);color:#eaf2fd;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero-stats{display:flex;gap:34px;margin-top:34px;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.6rem;color:var(--accent);line-height:1.2}
+.hero-stats small{color:#bccfe6;font-size:.82rem}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:0 22px 48px rgba(6,18,36,.45);width:100%;object-fit:cover;
+  aspect-ratio:16/11;
+}
+.float-card{
+  position:absolute;left:-18px;bottom:-22px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);display:flex;align-items:center;gap:10px;
+  font-size:.86rem;max-width:78%;
+}
+.float-card .dot{width:10px;height:10px;border-radius:50%;background:var(--mint);flex:0 0 auto}
+
+/* 通用 section */
+section{padding:64px 0}
+.sec-head{max-width:720px;margin-bottom:34px}
+.sec-eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--main);
+  background:#e2ecf9;padding:5px 12px;border-radius:999px;margin-bottom:12px;
+}
+.sec-head h2{font-size:1.85rem;line-height:1.35;margin-bottom:10px;color:var(--main-deep)}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+.alt{background:#fff}
+
+/* 内容卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 4px 14px rgba(20,42,74,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cde8}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body h3{font-size:1.12rem;color:var(--main-deep);line-height:1.45}
+.card-body p{font-size:.92rem;color:var(--ink-soft)}
+.card-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.tag{
+  font-size:.76rem;padding:4px 10px;border-radius:999px;background:#eef3fb;color:#33527e;
+  border:1px solid #dce7f6;
+}
+.tag.accent{background:#fdf1de;color:#a8641a;border-color:#f6dfbd}
+
+/* 内容板块双列 */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:start}
+.prose p{margin-bottom:16px;color:#2b3948;font-size:1rem}
+.prose h3{font-size:1.2rem;color:var(--main-deep);margin:24px 0 10px}
+.prose ul{display:grid;gap:10px;margin:6px 0 18px}
+.prose li{position:relative;padding-left:22px;color:#33465c;font-size:.96rem}
+.prose li::before{content:"";position:absolute;left:4px;top:.7em;width:8px;height:8px;border-radius:2px;background:var(--accent)}
+.aside-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 4px 16px rgba(20,42,74,.05)}
+.aside-box h3{font-size:1.1rem;color:var(--main-deep);margin-bottom:14px}
+.notice-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:.92rem;color:#3a4c63}
+.notice-item:last-child{border-bottom:none}
+.notice-item time{color:#8b9bb0;font-size:.8rem;flex:0 0 74px}
+
+/* 筛选 + 卡片 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.chip{
+  background:#fff;border:1px solid #cfdcee;color:#33527e;border-radius:999px;
+  padding:8px 16px;font-size:.88rem;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-deep)}
+.chip:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}
+.chip.on{background:var(--main);border-color:var(--main);color:#fff}
+.search-input{
+  margin-left:auto;display:flex;align-items:center;gap:8px;background:#fff;
+  border:1px solid #cfdcee;border-radius:999px;padding:7px 8px 7px 16px;min-width:230px;
+}
+.search-input input{border:none;outline:none;font-size:.92rem;color:var(--ink);width:100%;background:transparent}
+.search-input button{
+  border:none;background:var(--main);color:#fff;border-radius:999px;padding:7px 16px;font-size:.85rem;font-weight:700;
+}
+.search-input button:hover{background:var(--main-deep)}
+.empty-tip{display:none;padding:26px;background:#fff;border-radius:var(--radius);border:1px dashed #c8d7ea;color:#5a6c83;text-align:center}
+
+/* 数据/评分区 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.metric{
+  background:linear-gradient(160deg,#fff,#f3f7fd);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;text-align:center;transition:transform .2s,box-shadow .2s;
+}
+.metric:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.metric b{display:block;font-size:1.75rem;color:var(--main);line-height:1.2}
+.metric span{font-size:.86rem;color:var(--ink-soft)}
+
+/* 常见问题 */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:16px 20px;
+  font-size:1rem;font-weight:700;color:var(--main-deep);display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq-q:hover{background:#f6f9fe}
+.faq-q:focus-visible{outline:3px solid #ffd27a;outline-offset:-3px}
+.faq-q .ico{color:var(--accent-deep);font-weight:900;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;color:#44566c;font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:18px}
+
+/* 互动条 */
+.interact{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px}
+.act-btn{
+  display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid #cfdcee;
+  color:#33527e;border-radius:999px;padding:8px 16px;font-size:.88rem;font-weight:600;transition:all .18s;
+}
+.act-btn:hover{border-color:var(--main);color:var(--main-deep);transform:translateY(-1px)}
+.act-btn:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}
+.act-btn.liked{background:#fdeee8;border-color:#f0b49a;color:#b4491f}
+.act-btn.saved{background:#fdf4e2;border-color:#f0cf9a;color:#9a6416}
+.act-btn.shared{background:#e9f7f2;border-color:#a7dbc9;color:#1d7a62}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(120deg,var(--main-deep),var(--main) 60%,#2a5f99);color:#fff;
+  border-radius:22px;padding:44px;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;
+  box-shadow:0 18px 40px rgba(18,41,74,.24);
+}
+.subscribe h2{font-size:1.6rem;margin-bottom:10px}
+.subscribe p{color:#cfdff3;font-size:.94rem}
+.sub-form{display:flex;gap:10px;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 200px;border:none;border-radius:999px;padding:13px 20px;font-size:.94rem;outline:none;
+}
+.sub-form input:focus{box-shadow:0 0 0 3px rgba(242,163,60,.65)}
+
+/* 页脚 */
+footer{background:#0f2138;color:#b9cde3;padding:52px 0 26px;font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px;margin-bottom:34px}
+.foot-grid h4{color:#fff;font-size:1rem;margin-bottom:14px}
+.foot-grid li{margin-bottom:9px}
+.foot-grid a:hover{color:var(--accent)}
+.foot-brand p{color:#93aac4;font-size:.88rem;margin-top:10px;max-width:26em}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;flex-wrap:wrap;
+  justify-content:space-between;gap:10px;color:#7f97b3;font-size:.82rem;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:20px;bottom:24px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--main);color:#fff;font-size:1.15rem;box-shadow:0 10px 24px rgba(18,41,74,.32);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--main-deep)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,16px);z-index:80;
+  background:#123b2f;color:#e8fff6;padding:11px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 12px 30px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:32px;padding:52px 0 58px}
+  .hero h1{font-size:2.1rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:28px}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .subscribe{grid-template-columns:1fr;padding:34px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:66px;background:var(--main-deep);
+    flex-direction:column;align-items:stretch;gap:0;padding:8px 16px 16px;
+    display:none;box-shadow:0 18px 26px rgba(10,24,44,.32);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px;border-radius:10px}
+  .menu-toggle{display:inline-block}
+  .nav-actions .btn-ghost{display:none}
+  section{padding:48px 0}
+  .sec-head h2{font-size:1.5rem}
+  .hero h1{font-size:1.72rem}
+  .hero-stats{gap:22px}
+  .grid-3{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr}
+  .search-input{margin-left:0;width:100%}
+  .float-card{left:0;bottom:-16px;font-size:.8rem}
+  .foot-grid{grid-template-columns:1fr}
+  .subscribe{padding:26px}
+  .subscribe h2{font-size:1.32rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="wrap nav-inner">
+    <div class="logo"><span class="logo-mark">牛</span>牛牛TV</div>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro" class="active">品牌介绍</a>
+      <a href="#content">内容专区</a>
+      <a href="#experience">观看体验</a>
+      <a href="#family">家庭场景</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" type="button" onclick="location.href='#content'">浏览片库</button>
+      <button class="btn btn-accent" type="button" onclick="location.href='#join'">预约体验</button>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1><em>牛牛TV</em>，让客厅重新成为一家人的观影中心</h1>
+        <p class="lead">牛牛TV是面向家庭场景打造的智能电视影音应用，聚合电影、剧集、综艺、少儿与体育内容，用高清画质、顺畅播放和贴心推荐，把每一次打开电视都变成轻松的相聚时光。</p>
+        <div class="hero-tags">
+          <span>电影剧集</span><span>少儿专区</span><span>体育赛事</span><span>多端同步</span><span>高清播放</span>
+        </div>
+        <div class="hero-cta">
+          <button class="btn btn-accent" type="button" onclick="location.href='#content'">查看内容专区</button>
+          <button class="btn btn-ghost" type="button" onclick="location.href='#experience'">了解观看体验</button>
+        </div>
+        <div class="hero-stats">
+          <div><b>2.6万+</b><small>小时精选内容</small></div>
+          <div><b>4K</b><small>高清画质专区</small></div>
+          <div><b>98%</b><small>播放流畅率</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1000&q=70" alt="牛牛TV在客厅智能电视上呈现高清影视内容的观影场景" loading="eager" width="1000" height="688">
+        <figcaption class="float-card"><span class="dot"></span>每晚黄金时段，与家人共享一部好电影</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">品牌介绍</span>
+        <h2>牛牛TV，为家庭而生的智能电视影音平台</h2>
+        <p>从内容挑选到播放体验，牛牛TV始终围绕"一家人一起看"这件事做设计。简洁的操作路径、清晰的内容分类、稳定的高清播放，让长辈看得懂、孩子看得开心、年轻人看得尽兴。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <p>牛牛TV的出发点很朴素：电视不应该只是背景音。我们希望重新拾起一家人围坐客厅、一起看片讨论的日常。因此，牛牛TV在内容组织上强调"好找"与"好看"——打开首页即能看见今日推荐、正在热播与家庭合家欢片单，不必反复翻找。</p>
+          <h3>内容结构：五大核心专区</h3>
+          <ul>
+            <li>电影专区：院线新片、经典修复与类型片合集，按题材和年代双重维度归类。</li>
+            <li>剧集专区：连续剧、微短剧与海外剧集，追剧进度自动记录，跨端续播。</li>
+            <li>综艺专区：音乐、生活、亲子与喜剧类综艺，轻松氛围适合茶余饭后。</li>
+            <li>少儿专区：动画、益智与科普内容，界面更大更简单，家长可设置观看时长。</li>
+            <li>体育专区：赛事集锦、运动纪实与健身课程，覆盖多种常见运动项目。</li>
+          </ul>
+          <h3>设计理念：少一点打扰，多一点专注</h3>
+          <p>牛牛TV在交互上尽量减少弹窗与跳转，主界面层级不超过三层，遥控器操作路径清晰。播放入口统一放置于卡片下方，选中状态、焦点状态都有明显的高亮描边，方便视力不同的家庭成员都能轻松操作。播放页支持一键切换清晰度与音轨，调节字幕大小与颜色，照顾不同观看习惯。</p>
+          <p>平台还提供每日内容日历，把新片上线、专题更新、赛事集锦等信息提前告知，让家庭观影更有计划感。所有这些细节，构成了牛牛TV对"舒适观影"的理解。</p>
+        </div>
+        <aside class="aside-box">
+          <h3>牛牛TV近期动态</h3>
+          <div class="notice-item"><time>12月2日</time><span>"冬日暖片"专题上线，收录三十部适合全家观看的温情电影。</span></div>
+          <div class="notice-item"><time>11月28日</time><span>少儿专区新增益智动画合集，支持家长设置单次观看时长。</span></div>
+          <div class="notice-item"><time>11月20日</time><span>剧集追更提醒功能优化，跨设备续播进度更准确。</span></div>
+          <div class="notice-item"><time>11月12日</time><span>体育专区更新赛事集锦栏目，覆盖篮球、足球与羽毛球。</span></div>
+          <div class="notice-item"><time>11月3日</time><span>播放页字幕样式自定义上线，支持字号与背景透明度调节。</span></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="content" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">内容专区</span>
+        <h2>找到今晚想看的那一部</h2>
+        <p>按类型筛选内容，或直接搜索片名关键词。牛牛TV把热门与口碑放在同一视野里，帮你更快做出选择。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容类型筛选">
+        <button class="chip on" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="movie">电影</button>
+        <button class="chip" type="button" data-filter="series">剧集</button>
+        <button class="chip" type="button" data-filter="variety">综艺</button>
+        <button class="chip" type="button" data-filter="kids">少儿</button>
+        <button class="chip" type="button" data-filter="sports">体育</button>
+        <label class="search-input">
+          <input id="searchBox" type="search" placeholder="搜索片名或关键词" aria-label="搜索牛牛TV内容">
+          <button type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+      <div class="grid-3" id="contentGrid">
+        <article class="card" data-cat="movie" data-title="山城来信 温情电影">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="牛牛TV电影专区《山城来信》温情电影海报氛围" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>《山城来信》：一封写给普通人的温情电影</h3>
+            <p>牛牛TV电影专区冬季暖片专题主推，讲述两代人的书信往来与城市变迁，节奏舒缓，适合全家一起慢慢看完。</p>
+            <div class="card-meta"><span class="tag accent">电影</span><span class="tag">温情</span><span class="tag">4K</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="series" data-title="长风渡口 年代剧集">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="牛牛TV剧集专区《长风渡口》年代剧集剧照风格场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>《长风渡口》：年代群像剧的细腻表达</h3>
+            <p>以小镇渡口为舞台的群像故事，人物关系扎实。牛牛TV支持追更提醒与跨端续播，通勤路上也不错过进度。</p>
+            <div class="card-meta"><span class="tag accent">剧集</span><span class="tag">年代</span><span class="tag">追更</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="variety" data-title="周末厨房 生活综艺">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=70" alt="牛牛TV综艺专区《周末厨房》生活美食综艺氛围" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>《周末厨房》：把烟火气请进客厅</h3>
+            <p>一档慢节奏生活综艺，每期邀请不同家庭分享家常菜与故事。适合饭后播放，边看边聊，气氛刚刚好。</p>
+            <div class="card-meta"><span class="tag accent">综艺</span><span class="tag">生活</span><span class="tag">下饭</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="kids" data-title="小牛问天 少儿科普">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70" alt="牛牛TV少儿专区《小牛问天》科普动画观看场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>《小牛问天》：给孩子的好奇心答案</h3>
+            <p>每集回答一个生活里的"为什么"，画面明快、语速友好。家长可在牛牛TV设置单次观看时长，看得开心也看得放心。</p>
+            <div class="card-meta"><span class="tag accent">少儿</span><span class="tag">科普</span><span class="tag">护眼</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="sports" data-title="赛场之外 体育纪实">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=70" alt="牛牛TV体育专区《赛场之外》体育纪实节目画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>《赛场之外》：运动员的真实日常</h3>
+            <p>纪录片式的体育内容，关注训练、伤病与家庭支持。牛牛TV体育专区同步更新赛事集锦，满足不同观赛习惯。</p>
+            <div class="card-meta"><span class="tag accent">体育</span><span class="tag">纪实</span><span class="tag">集锦</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="movie" data-title="午夜电台 悬疑电影">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="牛牛TV电影专区《午夜电台》悬疑电影观影氛围" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>《午夜电台》：小成本悬疑的巧思之作</h3>
+            <p>单场景叙事的悬疑电影，靠对话与声音推进剧情。建议佩戴耳机或使用牛牛TV的音效增强模式，临场感更足。</p>
+            <div class="card-meta"><span class="tag accent">电影</span><span class="tag">悬疑</span><span class="tag">音效</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的内容，换个关键词或类型试试。牛牛TV的内容库每周更新，欢迎稍后再来看看。</p>
+
+      <div class="interact">
+        <button class="act-btn" id="likeBtn" type="button" aria-pressed="false">♡ 喜欢 <span id="likeCount">1286</span></button>
+        <button class="act-btn" id="saveBtn" type="button" aria-pressed="false">☆ 收藏片单</button>
+        <button class="act-btn" id="shareBtn" type="button">↗ 分享页面</button>
+        <button class="act-btn" id="copyBtn" type="button">⧉ 复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">观看体验</span>
+        <h2>清晰、顺畅、不费劲的播放体验</h2>
+        <p>牛牛TV把技术细节藏在背后，把简单留给你。自适应清晰度、稳定缓冲与跨端同步，构成了日常观影的底层保障。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>4K</b><span>高清专区画质</span></div>
+        <div class="metric"><b>98%</b><span>播放流畅率</span></div>
+        <div class="metric"><b>3层</b><span>主界面操作层级</span></div>
+        <div class="metric"><b>7天</b><span>观看记录留存</span></div>
+      </div>
+      <div class="split" style="margin-top:40px">
+        <div class="prose">
+          <h3>自适应清晰度，网络波动也不打断剧情</h3>
+          <p>牛牛TV会根据当前网络状况自动调整播放码率，在保证画面清晰的同时减少卡顿。用户也可以在播放页手动锁定清晰度，对网络环境稳定的家庭来说，固定高清档位能获得更一致的观感体验。</p>
+          <h3>跨端续播，客厅看到一半也能接着看</h3>
+          <p>登录同一账号后，牛牛TV会记录剧集与电影的观看进度。晚间的客厅大屏与白天的移动端之间可以自然衔接，无需手动拖拽进度条。对于追更剧集，平台还提供更新提醒，避免错过新一集上线。</p>
+          <h3>遥控器友好的焦点设计</h3>
+          <p>大屏交互与手机不同，牛牛TV的每一个可点击元素都具备明显的焦点状态：卡片放大、描边高亮、按钮变色，反馈清晰可辨。方向键的移动顺序经过编排，横向浏览片单不会出现"跳来跳去"的困惑。</p>
+          <h3>无障碍与适老细节</h3>
+          <p>字幕支持字号与背景透明度调节，对听力不便的观众更友好；界面文字对比度满足可读性要求；重要的操作按钮保持较大点击区域，减少误触。牛牛TV希望不同年龄段的家庭成员都能顺畅使用。</p>
+        </div>
+        <aside class="aside-box">
+          <h3>热门片单速览</h3>
+          <div class="notice-item"><time>片单</time><span>合家欢电影：适合全家一起看的十二部温情作品</span></div>
+          <div class="notice-item"><time>片单</time><span>轻松综艺：饭后不用动脑的下饭节目合集</span></div>
+          <div class="notice-item"><time>片单</time><span>少儿科普：把好奇心交给动画来回答</span></div>
+          <div class="notice-item"><time>片单</time><span>体育纪实：赛场之外的努力同样动人</span></div>
+          <div class="notice-item"><time>片单</time><span>周末悬疑：一部电影，一次完整的推理体验</span></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="family" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">家庭场景</span>
+        <h2>不同的人，在牛牛TV找到各自的频道</h2>
+        <p>同一块屏幕，四种观看方式。牛牛TV尝试让每位家庭成员都能快速抵达自己喜欢的内容。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=800&q=70" alt="长辈在牛牛TV上观看戏曲与老电影的客厅场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>给长辈：大字界面与经典内容</h3>
+            <p>牛牛TV为长辈准备了简化的首页视图，字体更大、栏目更少。戏曲、经典老电影与年代剧集集中在固定入口，减少寻找成本。播放时支持一键放大字幕，观看更省力。</p>
+            <div class="card-meta"><span class="tag">适老</span><span class="tag">经典</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=800&q=70" alt="孩子通过牛牛TV少儿专区观看科普动画" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>给孩子：少儿专区与观看时长管理</h3>
+            <p>少儿专区内容经过人工编目，动画、益智、科普分区明确。家长可设置单次观看时长与休息提醒，还能把首页锁定在少儿模式，让孩子自己操作也不易误入其他栏目。</p>
+            <div class="card-meta"><span class="tag">少儿模式</span><span class="tag">护眼</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=800&q=70" alt="年轻人在牛牛TV上追剧与观看体育集锦" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>给年轻人：追更提醒与赛事集锦</h3>
+            <p>剧集追更提醒、体育赛事集锦、纪录短片，通勤与睡前都能快速看完一段。牛牛TV的进度同步让大屏与小屏自然衔接，碎片时间也能跟上剧情节奏。</p>
+            <div class="card-meta"><span class="tag">追更</span><span class="tag">集锦</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">常见问题</span>
+        <h2>关于牛牛TV，你可能想知道</h2>
+        <p>点击问题展开回答。若仍有疑问，可通过页脚的反馈入口联系我们。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">牛牛TV支持哪些设备使用？<span class="ico">+</span></button>
+          <div class="faq-a"><p>牛牛TV面向智能电视与电视盒子提供应用，同时支持在同一账号下关联移动端观看。登录账号后，观看记录与收藏片单会在设备之间同步，方便在不同场景继续观看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何为孩子设置观看时长？<span class="ico">+</span></button>
+          <div class="faq-a"><p>进入牛牛TV的设置页，选择"少儿模式"，即可开启单次观看时长限制与休息提醒，并可将首页固定为少儿专区。设置需要家长验证才能关闭，避免孩子自行修改。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放卡顿怎么办？<span class="ico">+</span></button>
+          <div class="faq-a"><p>牛牛TV默认启用自适应清晰度，网络波动时会自动调整码率。如果仍然卡顿，可以在播放页手动切换清晰度档位，或检查路由器与电视之间的连接方式，优先使用有线网络或靠近路由器的无线频段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">字幕可以调大吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以。在播放页打开设置菜单，选择"字幕样式"，即可调整字号、颜色与背景透明度。牛牛TV为长辈用户准备了几组预设样式，一键切换即可获得更清晰的观看效果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容多久更新一次？<span class="ico">+</span></button>
+          <div class="faq-a"><p>牛牛TV的电影、剧集与综艺内容按周更新，专题片单通常配合节气与生活主题上线。少儿与体育内容根据更新节奏同步维护，具体上线信息可在首页的内容日历中查看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="alt">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>预约一次牛牛TV家庭观影体验</h2>
+          <p>留下邮箱，我们会发送产品体验指南与每周精选片单。你可以随时在提醒邮件中取消订阅，不会有额外打扰。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="输入邮箱预约体验" required>
+          <button class="btn btn-accent" type="submit">提交预约</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo" style="color:#fff"><span class="logo-mark">牛</span>牛牛TV</div>
+        <p>牛牛TV是面向家庭的智能电视影音平台，聚合电影、剧集、综艺、少儿与体育内容，让客厅重新成为一家人的观影中心。</p>
+      </div>
+      <div>
+        <h4>内容专区</h4>
+        <ul>
+          <li><a href="#content">电影专区</a></li>
+          <li><a href="#content">剧集专区</a></li>
+          <li><a href="#content">综艺专区</a></li>
+          <li><a href="#content">少儿专区</a></li>
+          <li><a href="#content">体育专区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于品牌</h4>
+        <ul>
+          <li><a href="#intro">品牌介绍</a></li>
+          <li><a href="#experience">观看体验</a></li>
+          <li><a href="#family">家庭场景</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">预约体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与支持</h4>
+        <ul>
+          <li>内容合作：partner@niuniutv.example.com</li>
+          <li>用户反馈：support@niuniutv.example.com</li>
+          <li>服务时间：每日 09:00–22:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 牛牛TV 家庭影音平台 · 保留所有权利</span>
+      <span>本页面内容用于品牌展示，片单与节目信息以应用内实际呈现为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuToggle=document.getElementById('menuToggle');
+  var navLinks=document.getElementById('navLinks');
+  if(menuToggle&&navLinks){
+    menuToggle.addEventListener('click',function(){
+      var open=navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded',open?'true':'false');
+      menuToggle.textContent=open?'✕':'☰';
+    });
+    navLinks.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        navLinks.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent='☰';
+      });
+    });
+  }
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    if(!toast)return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 内容筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#contentGrid .card');
+  var searchBox=document.getElementById('searchBox');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchBox&&searchBox.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var matchCat=currentFilter==='all'||card.getAttribute('data-cat')===currentFilter;
+      var text=(card.getAttribute('data-title')||'')+' '+card.textContent;
+      var matchKw=!kw||text.toLowerCase().indexOf(kw)>-1;
+      var show=matchCat&&matchKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    if(emptyTip)emptyTip.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('on');});
+      chip.classList.add('on');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(searchBox){
+    searchBox.addEventListener('input',applyFilter);
+    searchBox.addEventListener('keydown',function(e){
+      if(e.key==='Enter'){e.preventDefault();applyFilter();}
+    });
+  }
+  var searchBtn=document.getElementById('searchBtn');
+  if(searchBtn){
+    searchBtn.addEventListener('click',function(){
+      applyFilter();
+      var kw=(searchBox&&searchBox.value||'').trim();
+      if(kw){
+        var n=0;
+        cards.forEach(function(c){if(c.style.display!=='none')n++;});
+        showToast(n?('已筛选出 '+n+' 条相关内容'):'没有匹配的内容，换个关键词试试');
+      }
+    });
+  }
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  if(likeBtn&&likeCount){
+    likeBtn.addEventListener('click',function(){
+      var liked=likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+      var n=parseInt(likeCount.textContent,10)||0;
+      likeCount.textContent=liked?n+1:n-1;
+      likeBtn.firstChild.nodeValue=liked?'♥ 已喜欢 ':'♡ 喜欢 ';
+    });
+  }
+
+  // 收藏
+  var saveBtn=document.getElementById('saveBtn');
+  if(saveBtn){
+    saveBtn.addEventListener('click',function(){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏片单';
+      showToast(saved?'已加入你的收藏片单':'已从收藏片单移除');
+    });
+  }
+
+  // 分享
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.share){
+        navigator.share({title:document.title,text:'牛牛TV 家庭影音平台',url:url}).catch(function(){});
+      }else if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，快去分享给家人吧');
+        }).catch(function(){showToast('请手动复制浏览器地址栏链接分享');});
+      }else{
+        showToast('请手动复制浏览器地址栏链接分享');
+      }
+      shareBtn.classList.add('shared');
+      setTimeout(function(){shareBtn.classList.remove('shared');},1600);
+    });
+  }
+
+  // 复制链接
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('页面链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动选择地址栏链接');
+        });
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('页面链接已复制');}
+        catch(e){showToast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 订阅表单
+  var subForm=document.getElementById('subForm');
+  if(subForm){
+    subForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      var email=document.getElementById('subEmail');
+      var val=(email.value||'').trim();
+      var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      if(!ok){
+        showToast('请输入有效的邮箱地址');
+        email.focus();
+        return;
+      }
+      showToast('预约成功，体验指南将发送至你的邮箱');
+      email.value='';
+    });
+  }
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "牛牛TV",
+  "url": "https://www.niuniutv.example.com/",
+  "description": "牛牛TV是面向家庭的智能电视影音平台，聚合电影、剧集、综艺、少儿与体育内容，支持多端同步与高清播放。",
+  "foundingDate": "2021",
+  "sameAs": [],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support@niuniutv.example.com",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "牛牛TV",
+  "url": "https://www.niuniutv.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.niuniutv.example.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "牛牛TV支持哪些设备使用？",
+      "acceptedAnswer": {"@type": "Answer", "text": "牛牛TV面向智能电视与电视盒子提供应用，同时支持在同一账号下关联移动端观看，观看记录与收藏片单会在设备之间同步。"}
+    },
+    {
+      "@type": "Question",
+      "name": "如何为孩子设置观看时长？",
+      "acceptedAnswer": {"@type": "Answer", "text": "进入牛牛TV设置页选择少儿模式，可开启单次观看时长限制与休息提醒，并将首页固定为少儿专区，关闭设置需要家长验证。"}
+    },
+    {
+      "@type": "Question",
+      "name": "播放卡顿怎么办？",
+      "acceptedAnswer": {"@type": "Answer", "text": "牛牛TV默认启用自适应清晰度，网络波动时会自动调整码率；也可在播放页手动切换清晰度，并优先使用有线网络或靠近路由器的无线频段。"}
+    },
+    {
+      "@type": "Question",
+      "name": "字幕可以调大吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "在播放页打开设置菜单选择字幕样式，即可调整字号、颜色与背景透明度，牛牛TV提供多组预设样式一键切换。"}
+    },
+    {
+      "@type": "Question",
+      "name": "内容多久更新一次？",
+      "acceptedAnswer": {"@type": "Answer", "text": "牛牛TV的电影、剧集与综艺内容按周更新，专题片单配合节气与生活主题上线，具体上线信息可在首页内容日历查看。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
